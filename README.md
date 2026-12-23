@@ -8,9 +8,9 @@ I’m a B.Tech student at SRMCEM building full-stack applications. I’m interes
 
 | Project | Engineering focus | Stack |
 | --- | --- | --- |
-| [RevGuard](https://github.com/yashraj-rastogi/RazorPayHackathon) | Processes failed recurring payments, classifies failures and records policy decisions. [Backend tests](https://github.com/yashraj-rastogi/RazorPayHackathon/tree/main/backend/tests) cover duplicate events and webhooks. | React, FastAPI, Firestore |
-| [MuneemJi](https://github.com/yashraj-rastogi/HackFest) | Lets shopkeepers record sales offline. A [stock ledger](https://github.com/yashraj-rastogi/HackFest/blob/main/src/db/ledger.ts) tracks inventory movements and sales history informs reorder suggestions. | TypeScript, React, IndexedDB |
-| [MedEasy](https://github.com/yashraj-rastogi/hackcbs) | A team project combining prescription digitization, medicine search and pharmacy discovery. Explore the [backend tests](https://github.com/yashraj-rastogi/hackcbs/tree/main/backend/tests) for AI responses and assistant memory. | Python, FastAPI, TypeScript |
+| [RevGuard](https://github.com/yashraj-rastogi/RevGaurd) | Processes failed recurring payments, classifies failures and records policy decisions. [Backend tests](https://github.com/yashraj-rastogi/RevGaurd/tree/main/backend/tests) cover duplicate events and webhooks. | React, FastAPI, Firestore |
+| [MuneemJi](https://github.com/yashraj-rastogi/muneemji) | Lets shopkeepers record sales offline. A [stock ledger](https://github.com/yashraj-rastogi/muneemji/blob/main/src/db/ledger.ts) tracks inventory movements and sales history informs reorder suggestions. | TypeScript, React, IndexedDB |
+| [MedEasy](https://github.com/yashraj-rastogi/medeasy) | A team project combining prescription digitization, medicine search and pharmacy discovery. Explore the [backend tests](https://github.com/yashraj-rastogi/medeasy/tree/main/backend/tests) for AI responses and assistant memory. | Python, FastAPI, TypeScript |
 
 ## More work
 
